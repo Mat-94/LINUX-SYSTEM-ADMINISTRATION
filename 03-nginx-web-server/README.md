@@ -278,7 +278,7 @@ Through this project, I practised:
 
 Screenshots documenting the implementation and testing are stored in the `screenshots/` directory.
 
-Suggested evidence:
+
 
 1. Nginx installation and version.
 2. Custom website HTML file.
